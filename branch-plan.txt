@@ -1,0 +1,13 @@
+Edit plan approval: 
+
+1) Update ProductDAO.addProduct() to upsert on duplicate product_id (so adding a product doesn’t fail).
+2) Update HistoryDAO.getAllHistory() and searchHistory() to JOIN products and filter products.is_active = TRUE.
+
+Files:
+- src/main/java/com/supermarket/dao/ProductDAO.java
+- src/main/java/com/supermarket/dao/HistoryDAO.java
+
+Result desired:
+- New product can be added.
+- After product deletion/inactivation, old history rows no longer show.
+

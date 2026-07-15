@@ -1,0 +1,22 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# IntelliJ / VSCode / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Cursor
+.cursor/
+
+# Test reports
+surefire-reports/
+
+
